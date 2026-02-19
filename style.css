@@ -6,56 +6,40 @@ body {
     font-family: var(--system-ui);
     margin: 0 auto;
     box-sizing: border-box;
-    width: 77vw;
+    width: 82vw;
     height: 100vh;
     background-color: rgb(13, 12, 12);
     display: flex;
     flex-wrap: wrap;
-    flex: 1;
-}
-h1 {
-    font-weight: bold;
-    color: white;
-    text-align: center;
 }
 
-.logo-container {
-    background-image: url(images/halie-west-25xggax4bSA-unsplash.jpg);
-    background-size: cover;
-    background-repeat: no-repeat;
-    min-height: 100vh;
-    width: 37%;
-    margin: 0;
-}
-
-.form-area {
-    background-color: white;
+main {
+    background-color: #f9f9fc;
     min-height: 100vh;
     width: 60%;
-}
-
-.form-data {
     display: flex;
+    justify-content: center;
+    gap: 10px;
     flex-direction: column;
 }
 
-.form-container {
-    display: flex;
-    gap: 20px;
+.second-text {
+    padding-top: 15px;
 }
 
 a {
     text-decoration: none;
     color: inherit;
 }
-main {
-    display: flex;
-    flex-direction: column;
-    justify-content: space-around;
+
+p {
+    font-size: 1.2em;
 }
 
-fieldset {
-    border: none;
+h1 {
+    font-weight: bold;
+    color: white;
+    text-align: center;
 }
 
 .image-container {
@@ -73,3 +57,102 @@ img {
     padding: 10px;
     
 }
+
+.logo-container {
+    background-image: url(images/halie-west-25xggax4bSA-unsplash.jpg);
+    background-size: cover;
+    background-repeat: no-repeat;
+    min-height: 100vh;
+    width: 37%;
+    margin: 0;
+}
+
+label {
+    font-size: 1rem;
+}
+
+input {
+    margin-bottom: 20px;
+    padding: 5px;
+    border-radius: 5px;
+    border: 1px solid #E5E7EB;
+    margin-right: 50px;
+    width: 250px;
+    height: 20px;
+
+
+}
+
+.form-data {
+    display: flex;
+    flex-direction: column;
+    flex-wrap: wrap;
+    
+}
+
+.form-container {
+    display: flex;
+    gap: 20px;
+}
+
+fieldset {
+    padding-left: 0;
+    padding-right: 20px;
+    border: none;
+}
+
+.first-section {
+    width: 71%;
+    margin-left: 50px;
+    text-align: left;
+    height: auto;
+    margin-top: 40px;
+    padding-bottom: 30px;
+    margin-top: 30px;
+}
+
+.second-section {
+    background-color: white;
+    padding-left: 50px;
+    box-shadow: 0px 5px 7px rgb(193, 194, 194);
+    padding-bottom: 15px;
+}
+
+.third-section {
+    width: 71%;
+    margin-left: 50px;
+    text-align: left;
+    
+}
+
+button {
+    background-color: #596D48;
+    color: white;
+    border-radius: 8px;
+    width: 230px;
+    height: 50px;
+    font-weight: bold;
+    font-size: 1.2rem;
+    margin-top: 30px;
+    border: none;
+    margin-bottom: 15px;
+}
+
+input[type="password"]:invalid {
+    border: 1px solid red;
+}
+
+input[type="text"]:invalid {
+    border: 1px solid red;
+}
+
+input[type="email"]:invalid {
+    border: 1px solid red;
+}
+
+input:focus {
+    border: 1px solid blue;
+    outline: none;
+    box-shadow: 1px 2px 3px rgb(121, 134, 134);
+}
+
